@@ -1,0 +1,11 @@
+.skills-grid{ display:flex; flex-wrap:wrap; gap:.6rem; margin-top:1rem; }
+.skill-pill{
+  background: linear-gradient(90deg, rgba(255,102,0,0.16), rgba(255,102,0,0.06));
+  border:1px solid rgba(255,102,0,0.12);
+  padding:.45rem .7rem;
+  border-radius:999px;
+  color:#fff;
+  font-weight:600;
+  transition: transform .15s ease;
+}
+.skill-pill:hover{ transform: translateY(-4px); }

@@ -1,0 +1,45 @@
+.hero-grid { display:grid; grid-template-columns: 1fr 320px; gap:2rem; align-items:center; padding:4rem 0; }
+.hi{ font-size:2.1rem; margin:0 0 .6rem; color: #fff; animation: fadeIn .7s ease both; }
+.name{ color:var(--accent); }
+.role{ margin:0 0 1.5rem; color: #bdbdbd; }
+.hero-actions { display:flex; gap:0.7rem; flex-wrap:wrap; }
+
+.btn-outline{
+  border:1px solid rgba(255,255,255,0.08);
+  padding:0.55rem 0.9rem;
+  border-radius:8px;
+  display:inline-flex;
+  align-items:center;
+  gap:0.5rem;
+  transition: transform .18s ease, background .18s ease;
+}
+.btn-outline:hover{ transform: translateY(-4px); background: rgba(255,102,0,0.06); color: #fff; }
+
+.btn-solid{
+  background:var(--accent);
+  color:#fff;
+  padding:0.55rem 0.9rem;
+  border-radius:8px;
+  display:inline-flex;
+  align-items:center;
+  gap:0.5rem;
+  text-decoration:none;
+}
+
+.bio-card{ background:var(--card-bg); padding:1.2rem; border-radius:10px; border: 1px solid rgba(255,255,255,0.03); }
+@keyframes fadeIn {
+  from{ opacity:0; transform: translateY(8px); }
+  to{ opacity:1; transform:none; }
+}
+
+@media (max-width:900px){
+  .hero-grid{ grid-template-columns: 1fr; }
+}
+
+.hero-img{
+  width:230px;
+  height:230px;
+  border-radius:50%;
+  object-fit:cover;
+  border:3px solid var(--accent);
+}

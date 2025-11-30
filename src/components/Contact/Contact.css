@@ -1,0 +1,34 @@
+.contact-grid{ display:grid; grid-template-columns: 1fr 320px; gap:1.2rem; align-items:start; }
+.contact-form{
+  background:var(--card-bg);
+  padding:1rem;
+  border-radius:10px;
+  border:1px solid rgba(255,255,255,0.03);
+  display:flex;
+  flex-direction:column;
+  gap:.6rem;
+}
+.contact-form label{ color:#cfcfcf; font-weight:600; }
+.contact-form input, .contact-form textarea{
+  background:transparent;
+  border:1px solid rgba(255,255,255,0.06);
+  padding:.6rem;
+  border-radius:8px;
+  color:#fff;
+}
+.submit-btn{
+  margin-top:.4rem;
+  background:var(--accent);
+  color:#fff;
+  padding:.6rem;
+  border-radius:8px;
+  border:none;
+  cursor:pointer;
+}
+.contact-info{ color:#d0d0d0; }
+.success{ color: #7efc8a; }
+.error{ color: #ff7b7b; }
+
+@media (max-width:900px){
+  .contact-grid{ grid-template-columns: 1fr; }
+}

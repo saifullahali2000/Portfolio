@@ -1,0 +1,12 @@
+.projects-grid{ display:grid; grid-template-columns: repeat(auto-fit,minmax(240px,1fr)); gap:1rem; margin-top:1rem; }
+.project-card{
+  background:var(--card-bg);
+  padding:1rem;
+  border-radius:10px;
+  border:1px solid rgba(255,255,255,0.03);
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.project-card:hover{ transform: translateY(-6px); box-shadow: 0 8px 30px rgba(0,0,0,0.6); }
+.project-card h3{ color: #fff; margin:0 0 .4rem; }
+.project-card p{ color:#cfcfcf; margin:0 0 .8rem; }
+.visit{ color:var(--accent); font-weight:600; }
